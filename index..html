@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fusion Restaurant - Gastronomie & Élégance</title>
+    <!-- GOOGLE FONTS PREMIUM : Cinzel (Titres) + Inter (Corps) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet" />
+    <!-- FONT AWESOME 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <header id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <i class="fas fa-utensils"></i> FUSION
+            </div>
+            <nav class="nav-links" id="navLinks">
+                <ul>
+                    <li><a href="#hero" class="active">Accueil</a></li>
+                    <li><a href="#about">Notre Histoire</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#chef">Le Chef</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-primary">Réserver</a>
+                <div class="hamburger" id="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="tagline">Saveurs du Monde</span>
+                <h1>Excellence <br />Culinaire</h1>
+                <p>Plongez au cœur d'une expérience gastronomique unique où la tradition rencontre l'innovation.</p>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary">Voir le Menu</a>
+                    <a href="#contact" class="btn btn-outline">Réserver une Table</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1555126634-323283e090fa?auto=format&fit=crop&w=800&q=80" alt="Plat Gastronomique" />
+            </div>
+        </div>
+        <div class="floating-element leaf-1"><i class="fas fa-leaf"></i></div>
+        <div class="floating-element leaf-2"><i class="fas fa-utensil-spoon"></i></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about section-padding" id="about">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="subtitle">Notre Vision</span>
+                <h2>L'Art de la Table Moderne</h2>
+            </div>
+            <div class="about-layout">
+                <div class="about-text reveal">
+                    <p>Chez <strong>Fusion Restaurant</strong>, chaque plat raconte une histoire. Nos chefs puisent leur inspiration dans les traditions du monde pour créer des symphonies de saveurs qui éveillent vos sens.</p>
+                    <p>Nous croyons que manger n'est pas seulement une nécessité, c'est une expérience. C'est pourquoi nous avons créé un cadre chaleureux et sophistiqué où chaque détail est pensé pour votre plaisir.</p>
+                    <a href="#menu" class="btn btn-primary">Découvrir nos Plats</a>
+                </div>
+                <div class="about-stats reveal">
+                    <div class="stat-card">
+                        <i class="fas fa-award"></i>
+                        <h3>15+</h3>
+                        <p>Récompenses Culinaires</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-users"></i>
+                        <h3>50k+</h3>
+                        <p>Clients Satisfaits</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-clock"></i>
+                        <h3>10</h3>
+                        <p>Ans d'Excellence</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services section-padding bg-dark" id="services">
+        <div class="container">
+            <div class="section-header white reveal">
+                <span class="subtitle">Pourquoi nous choisir</span>
+                <h2>Une Expérience Inoubliable</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card reveal">
+                    <div class="icon-box"><i class="fas fa-truck-fast"></i></div>
+                    <h3>Service Rapide</h3>
+                    <p>Un service aussi fluide que raffiné, pour que vous profitiez de chaque instant.</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="icon-box"><i class="fas fa-leaf"></i></div>
+                    <h3>Produits Frais</h3>
+                    <p>Des ingrédients sourcés quotidiennement auprès des meilleurs producteurs locaux.</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="icon-box"><i class="fas fa-music"></i></div>
+                    <h3>Ambiance Unique</h3>
+                    <p>Un cadre intimiste et élégant, parfait pour les dîners en amoureux ou entre amis.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="menu section-padding" id="menu">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="subtitle">Notre Carte</span>
+                <h2>Plats Signature</h2>
+            </div>
+            <div class="menu-grid">
+                <div class="menu-item reveal">
+                    <div class="menu-img">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=400&q=80" alt="Pizza">
+                        <span class="badge">Populaire</span>
+                    </div>
+                    <h3>Margherita Étoilée</h3>
+                    <p>Tomate, mozzarella di bufala, basilic frais, huile d'olive extra vierge.</p>
+                    <span class="price">22€</span>
+                    <button class="add-cart"><i class="fas fa-plus-circle"></i> Commander</button>
+                </div>
+                <div class="menu-item reveal">
+                    <div class="menu-img">
+                        <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=400&q=80" alt="Saumon">
+                        <span class="badge">Chef's Special</span>
+                    </div>
+                    <h3>Saumon Ocean</h3>
+                    <p>Filet de saumon rôti, écrasé de pommes de terre, sauce citronnée.</p>
+                    <span class="price">28€</span>
+                    <button class="add-cart"><i class="fas fa-plus-circle"></i> Commander</button>
+                </div>
+                <div class="menu-item reveal">
+                    <div class="menu-img">
+                        <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?auto=format&fit=crop&w=400&q=80" alt="Riz">
+                        <span class="badge">Végétarien</span>
+                    </div>
+                    <h3>Riz Parfumé</h3>
+                    <p>Riz basmati, légumes de saison, épices douces et herbes fraîches.</p>
+                    <span class="price">18€</span>
+                    <button class="add-cart"><i class="fas fa-plus-circle"></i> Commander</button>
+                </div>
+                <div class="menu-item reveal">
+                    <div class="menu-img">
+                        <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=400&q=80" alt="Dessert">
+                    </div>
+                    <h3>Délice Chocolaté</h3>
+                    <p>Fondant au chocolat, cœur coulant, glace à la vanille.</p>
+                    <span class="price">12€</span>
+                    <button class="add-cart"><i class="fas fa-plus-circle"></i> Commander</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CHEF -->
+    <section class="chef section-padding bg-dark" id="chef">
+        <div class="container chef-layout">
+            <div class="chef-image-wrapper reveal">
+                <div class="chef-bg-shape"></div>
+                <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=600&q=80" alt="Chef Étoilé">
+            </div>
+            <div class="chef-content reveal">
+                <span class="subtitle">Rencontrez notre Chef</span>
+                <h2>Julien Delacroix</h2>
+                <p class="chef-desc">Fort de 15 années d'expérience dans les plus grandes cuisines du monde, le Chef Julien apporte une vision unique et passionnée à chaque plat. Formé à l'école Ferrandi, il a reçu 3 étoiles Michelin pour son approche innovante de la cuisine fusion.</p>
+                <div class="chef-credentials">
+                    <div class="cred-item">
+                        <i class="fas fa-trophy"></i>
+                        <span>Meilleur Chef 2022</span>
+                    </div>
+                    <div class="cred-item">
+                        <i class="fas fa-certificate"></i>
+                        <span>Formation Internazionale</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact section-padding" id="contact">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="subtitle">Infos Pratiques</span>
+                <h2>Contact & Réservations</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-form reveal">
+                    <h3>Envoyez-nous un message</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Votre Nom" required>
+                            <input type="email" placeholder="Votre Email" required>
+                        </div>
+                        <input type="text" placeholder="Sujet" required>
+                        <textarea rows="5" placeholder="Votre message..." required></textarea>
+                        <button type="submit" class="btn btn-primary">Envoyer</button>
+                    </form>
+                </div>
+                <div class="hours-info reveal">
+                    <div class="hours-card">
+                        <h3><i class="fas fa-clock"></i> Horaires</h3>
+                        <ul>
+                            <li><span>Lundi - Jeudi</span> 12h00 - 22h00</li>
+                            <li><span>Vendredi - Samedi</span> 12h00 - 00h00</li>
+                            <li><span>Dimanche</span> 12h00 - 18h00</li>
+                        </ul>
+                        <div class="location">
+                            <h4><i class="fas fa-map-pin"></i> Nous trouver</h4>
+                            <p>12 Rue de la Gastronomie, 75001 Paris</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <i class="fas fa-utensils"></i> Fusion
+                <p>L'élégance culinaire au service de vos papilles.</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-group">
+                    <h4>Liens Rapides</h4>
+                    <a href="#hero">Accueil</a>
+                    <a href="#menu">Menu</a>
+                    <a href="#about">À propos</a>
+                </div>
+                <div class="link-group">
+                    <h4>Contact</h4>
+                    <a href="mailto:contact@fusion.com">contact@fusion.com</a>
+                    <a href="tel:+33123456789">+33 1 23 45 67 89</a>
+                </div>
+                <div class="link-group socials">
+                    <h4>Suivez-nous</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Fusion Restaurant. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
